@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background: rgba(0, 0, 0, 0.7) url(filipinofood.gif) center center fixed;
+    background-size: cover;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.content .btn {
+    color: #fff;
+    align-items: center;
+    display: inline-block;
+    padding:  18px;
+    background-color: #ff7200;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    margin-right: 40%;
+    text-align: center;
+
+
+}
+
+.container h1{
+    text-align: center;
+    color: wheat;
+    margin-left: 10px;
+    cursor: pointer;
+    margin-right: 20%;
+    font-size: 40px;
+    background-color: orangered;
+    border-radius: 10px;
+}
+
+
+.container H1:hover{
+    transition:ease-in-out;
+    transition-duration: 1.2S ;
+    color: aqua;
+    background-color: #ff7200;
+}
+
+.navbar ul li{
+    display: inline-block;
+    padding: 18px;
+    text-transform: uppercase;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 4px;
+    transition: 1.5s;
+}
+
+.navbar ul li a:hover{
+    color: aqua;
+    box-shadow: 0 3px 50px coral inset ;
+    border-radius: 6px;
+}
+
+.navbar .reservation{
+    padding: 8px;
+    background-color: coral;
+    border-radius: 5px;
+}
+
+.content{
+    position: absolute;
+    color: #fff;
+    top: 40%;
+    left: 30%;
+}
+
+.content h3{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 20px;
+    margin-left: 10%;
+    margin-right: 50%;
+}
+ 
+.content h1{
+    font-size: 40px;
+    margin-left:  -10%;
+}
+
+.content p{
+    text-align: center;
+    margin-top: 18px;
+    margin-right: 2%;
+    margin-left:-35%;
+
+}
+
+
+
+
+.menu a{
+    position: absolute;
+    justify-content: center;
+    margin-top: 500px;
+    margin-left: 900px;
+    font-size: 38px;
+    color: coral;
+    text-decoration: none;
+    border-width: 40px;
+    
+}
+
+
+
+
+
+
+.content h2{ 
+    text-align: center;
+    text-shadow: violet;
+    box-shadow:  rgb(9, 206, 156) inset
+
+}
+.content  a:hover{
+    transition: ease-in-out;
+    transition-duration: 1s;
+    color: rgb(8, 255, 119);
+    background-size: 55px;
+    padding: 30PX;
+    border-radius: 12px;
+    
+
+}
+
